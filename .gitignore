@@ -1,6 +1,9 @@
 # Compiled class file
 *.class
 
+# Maven 构建产物和测试报告
+/target/
+
 # Log file
 *.log
 
